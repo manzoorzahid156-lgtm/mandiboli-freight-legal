@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account &amp; Data Deletion - MandiBoli Freight</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #2D3748;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 24px;
+            background-color: #F7FAFC;
+        }
+        .container {
+            background: #FFFFFF;
+            padding: 36px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        h1 { color: #1A365D; border-bottom: 2px solid #E2E8F0; padding-bottom: 12px; }
+        h2 { color: #2B6CB0; margin-top: 24px; }
+        ul, ol { padding-left: 20px; }
+        li { margin-bottom: 8px; }
+        .badge {
+            background-color: #2F855A;
+            color: white;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+        .callout {
+            background-color: #FFF5F5;
+            border-left: 4px solid #C53030;
+            padding: 14px 18px;
+            border-radius: 6px;
+            margin: 18px 0;
+        }
+        .callout-green {
+            background-color: #F0FFF4;
+            border-left: 4px solid #2F855A;
+            padding: 14px 18px;
+            border-radius: 6px;
+            margin: 18px 0;
+        }
+        .footer {
+            margin-top: 36px;
+            font-size: 0.9rem;
+            color: #718096;
+            border-top: 1px solid #E2E8F0;
+            padding-top: 16px;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>Account &amp; Data Deletion <span class="badge">MandiBoli Freight</span></h1>
+    <p><strong>App Name:</strong> MandiBoli Freight</p>
+    <p><strong>Developer Contact:</strong> <a href="mailto:manzoorzahid156@gmail.com">manzoorzahid156@gmail.com</a></p>
+
+    <p>You can permanently delete your <strong>MandiBoli Freight</strong> account and associated personal/KYC data at any time either directly inside the Android app or via an email deletion request.</p>
+
+    <h2>Option A: Delete Your Account Instantly Inside the App (Recommended)</h2>
+    <div class="callout-green">
+        <ol>
+            <li>Open <strong>MandiBoli Freight</strong> on your Android device and sign in.</li>
+            <li>Go to the <strong>Profile</strong> or <strong>Support Centre</strong> tab and tap <strong>Privacy &amp; Delete Account</strong>.</li>
+            <li>Select the <strong>Delete Account</strong> tab.</li>
+            <li>Review the summary, check the confirmation box, type <code>DELETE</code>, and tap <strong>Permanently Delete My Account</strong>.</li>
+        </ol>
+        <p style="margin-bottom: 0;">Your account, verified session, profile, and KYC records are deleted immediately upon confirmation.</p>
+    </div>
+
+    <h2>Option B: Request Deletion via Web / Email (If You Uninstalled the App or Cannot Sign In)</h2>
+    <p>If you no longer have access to the app, send an email from your registered email address (or include your registered phone number) to:</p>
+    <p><strong>Email:</strong> <a href="mailto:manzoorzahid156@gmail.com?subject=MandiBoli%20Freight%20Account%20Deletion%20Request">manzoorzahid156@gmail.com</a><br>
+    <strong>Subject:</strong> <code>MandiBoli Freight Account Deletion Request</code></p>
+    <p>Once we verify account ownership, our support team will permanently process your deletion within <strong>7 to 30 days</strong> and send a confirmation reply.</p>
+
+    <h2>What Data Is Deleted</h2>
+    <ul>
+        <li><strong>Authentication &amp; Identity:</strong> Login account (`auth.users`), email address, and verified mobile phone binding (`phone_verified`, `truecaller_nonces`).</li>
+        <li><strong>Profile &amp; KYC Verification Records:</strong> Your `profiles` and `kyc_submissions` rows (name, masked Aadhaar/PAN, bank details, license/vehicle registration details).</li>
+        <li><strong>Uploaded KYC Documents:</strong> All driver/shipper KYC images stored in the private `kyc-documents` cloud storage bucket, plus cached local files and encrypted tokens on your device.</li>
+        <li><strong>Open Marketplace Listings:</strong> Any unbooked `OPEN` freight loads or unaccepted `bids` created by your account.</li>
+    </ul>
+
+    <h2>Temporary Safeguard Hold During Active Trips or Open Disputes</h2>
+    <div class="callout">
+        <p style="margin: 0;">For cargo accountability and counterparty safety, accounts with an <strong>active delivery trip</strong> or an <strong>open dispute</strong> cannot be deleted until the active trip is completed/cancelled or the dispute is resolved. Minimal anonymized audit entries (without personal identifiers) may be retained strictly for marketplace security compliance.</p>
+    </div>
+
+    <div class="footer">
+        &copy; 2026 MandiBoli Freight. All rights reserved. | <a href="privacy-policy.html">Privacy Policy</a>
+    </div>
+</div>
+</body>
+</html>
